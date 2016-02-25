@@ -5,5 +5,5 @@
 You can run a specific integration test from Gradle as follows:
 
 ```
-gradle -DintegrationTest.single=WorkflowCatalogQueryBuilderIntegrationTest integrationTest
+gradle -DintegrationTest.single=WorkflowRevisionControllerQueryIntegrationTest integrationTest
 ```
